@@ -20,15 +20,33 @@ Edits waiting for approval:
 
 [![Pending articles awaiting approval](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-pending-articles.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-pending-articles.png)
 
-Approving or rejecting a pending edit shows a diff against the current version:
+Comparing the live version with a pending edit shows, in the readable view, what the edit changes, with buttons to approve or reject it. **Source** shows the BBCode diff instead:
 
-[![Version diff with approve and reject actions](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-compare.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-compare.png)
+[![Readable compare of a pending edit, with approve and reject buttons](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-compare.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-compare.png)
 
 ## Moderator controls
 
-The version history page has a **Moderator controls** menu for taking an article offline or deleting it:
+The version history page has a **Restore** link for each older version, and a **Moderator controls** menu for taking an article offline, moving it to a new name, or deleting it:
 
-[![Moderator controls: set article inactive, delete article](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-moderator-controls.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-moderator-controls.png)
+[![Version history with Restore links, and the moderator controls: set article inactive, move article, delete article](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-moderator-controls.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-moderator-controls.png)
+
+## Moving an article
+
+**Move article** gives an article a new name. Every version, its uploaded files and its watchers move with it, and a redirect can be left at the old name:
+
+[![The move form: new name, title, and leave a redirect at the old name](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-move.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-move.png)
+
+## Templates
+
+The templates page lists every template, with a **How to use templates** box, and under each template a preview and how to write it:
+
+[![The templates page with its help box and a template's preview open](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-templates.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-templates.png)
+
+## Categories
+
+The categories page lists every category with its description, with a **How to use categories** box, and under each category its articles and how to add one:
+
+[![The categories page with its help box and a category's articles open](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-categories.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-categories.png)
 
 ## Linking between articles
 
