@@ -56,9 +56,13 @@ The choice, and how long an editor holds an article, are under ACP > Extensions 
 
 [![The Protect article page with a group ticked](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protect.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protect.png)
 
-A protected article says who may edit it, below the article:
+A protected article says who may edit it, below the article; the padlock button among its buttons opens Protect article and turns red while the article is protected:
 
 [![A protected article with its note](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protected-article.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protected-article.png)
+
+In the wiki's lists, a lock beside the title marks a protected article; hovering it names the groups:
+
+[![Recent changes with a lock beside a protected article](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protected-list.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protected-list.png)
 
 ## Templates
 
