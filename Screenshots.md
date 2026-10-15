@@ -50,6 +50,16 @@ The choice, and how long an editor holds an article, are under ACP > Extensions 
 
 [![The wiki settings in the ACP](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-settings.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-settings.png)
 
+## Protecting an article
+
+**Protect article**, under Moderator controls, names the groups whose members may edit an article:
+
+[![The Protect article page with a group ticked](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protect.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protect.png)
+
+A protected article says who may edit it, below the article:
+
+[![A protected article with its note](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protected-article.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-protected-article.png)
+
 ## Templates
 
 The templates page lists every template, with a **How to use templates** box, and under each template a preview and how to write it:
