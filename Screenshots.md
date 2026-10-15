@@ -82,6 +82,12 @@ ACP > Extensions > Wiki > Starter templates gets the templates of [phpbbmodders/
 
 [![The Starter templates page in the ACP](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-starter-templates.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-starter-templates.png)
 
+## BBCodes only for the wiki
+
+ACP > Extensions > Wiki > BBCodes lists the board's custom BBCodes. A ticked one works only in wiki articles: posts, private messages and signatures can't use it, and its button shows only in the wiki editor:
+
+[![The wiki BBCodes page in the ACP, with one BBCode ticked](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-bbcodes.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-bbcodes.png)
+
 ## Categories
 
 The categories page lists every category with its description, with a **How to use categories** box, and under each category its articles and how to add one:
