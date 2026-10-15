@@ -42,6 +42,18 @@ The templates page lists every template, with a **How to use templates** box, an
 
 [![The templates page with its help box and a template's preview open](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-templates.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-templates.png)
 
+## Infobox, navbox and centred text
+
+An article with an infobox floating at the right (a table with `class="infobox"`), a line in `<center>`, and a navbox: a `<details class="navbox">` box of links the reader can close. The starter templates `{{Infobox}}` and `{{Navbox}}` draw them:
+
+[![An article with an infobox, a centred line and a navbox](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-infobox-navbox.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-infobox-navbox.png)
+
+## Starter templates
+
+ACP > Extensions > Wiki > Starter templates gets the templates of [phpbbmodders/wiki-templates](https://github.com/phpbbmodders/wiki-templates) and installs the ones ticked. A template the board already has, and one whose page was edited on the board, are listed but not ticked:
+
+[![The Starter templates page in the ACP](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-starter-templates.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-starter-templates.png)
+
 ## Categories
 
 The categories page lists every category with its description, with a **How to use categories** box, and under each category its articles and how to add one:
