@@ -36,6 +36,20 @@ The version history page has a **Restore** link for each older version, and a **
 
 [![The move form: new name, title, and leave a redirect at the old name](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-move.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-move.png)
 
+## Two people editing one article
+
+With **Notice** (the default), the edit form names whoever else has the article open, and since when:
+
+[![The edit form naming another editor](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-edit-notice.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-edit-notice.png)
+
+With **Lock**, a second editor is told who holds the article and until when; moderators also get **Break the lock**:
+
+[![The page a second editor gets while the article is locked](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-edit-locked.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-edit-locked.png)
+
+The choice, and how long an editor holds an article, are under ACP > Extensions > Wiki > Settings:
+
+[![The wiki settings in the ACP](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-settings.png)](https://raw.githubusercontent.com/phpbbmodders/phpbb-ext-wiki/main/docs/images/wiki-acp-settings.png)
+
 ## Templates
 
 The templates page lists every template, with a **How to use templates** box, and under each template a preview and how to write it:
